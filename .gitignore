@@ -1,0 +1,11 @@
+# File konfigurasi lokal
+.env
+
+# File upload pelanggan
+uploads/*
+!uploads/.gitkeep
+
+# File sementara
+*.log
+.DS_Store
+Thumbs.db
